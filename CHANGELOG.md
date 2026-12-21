@@ -7,3 +7,4 @@
 - DLCs traduzidas: Year of the Snake, Nightmare in North Point, Zodiac Tournament e Wheels of Fury.
 - Fonte das legendas aumentada de 21 px para 26 px.
 - Instalador e desinstalador em script aberto (PowerShell), sem `.exe`.
+- Patch xdelta (`UI.big.xdelta` e `UI.bix.xdelta`) para quem prefere o Delta Patcher.

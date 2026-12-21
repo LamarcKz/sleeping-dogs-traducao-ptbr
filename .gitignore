@@ -1,0 +1,8 @@
+*.zip
+*.big
+*.bix
+*.add
+dados/
+Thumbs.db
+desktop.ini
+__pycache__/

@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- BANNER: coloque a imagem em docs/imagens/banner.png e tire este comentário da linha abaixo -->
-<!-- <img src="docs/imagens/banner.png" alt="Sleeping Dogs em português do Brasil" width="100%"> -->
+<img src="docs/imagens/banner.jpg" alt="Sleeping Dogs em português do Brasil" width="100%">
 
 # Sleeping Dogs: Definitive Edition — Tradução PT-BR
 
@@ -29,15 +28,14 @@
 
 São mais de 20 mil linhas de texto. Nomes de personagens e gangues seguem o original (Sun On Yee, 18K, Dogeyes). Os apelidos foram traduzidos (Cara de Rato, Rabo de Cavalo, Tio Po).
 
-<!-- FOTOS: coloque os prints em docs/imagens/ e tire os comentários desta seção
 ## 📸 Fotos
 
 | | |
 |:---:|:---:|
-| <img src="docs/imagens/01-menu.png" width="420"><br>Menus em português | <img src="docs/imagens/02-opcoes.png" width="420"><br>Opções |
-| <img src="docs/imagens/03-legenda.png" width="420"><br>Legendas maiores | <img src="docs/imagens/04-celular.png" width="420"><br>Celular |
-| <img src="docs/imagens/05-missao.png" width="420"><br>Objetivos das missões | <img src="docs/imagens/06-dlc.png" width="420"><br>DLCs traduzidas |
--->
+| <img src="docs/imagens/01-menu.jpg" width="420"><br>Menu principal | <img src="docs/imagens/02-pausa.jpg" width="420"><br>Menu de pausa |
+| <img src="docs/imagens/03-opcoes.jpg" width="420"><br>Opções | <img src="docs/imagens/04-legenda.jpg" width="420"><br>Legendas com fonte maior |
+| <img src="docs/imagens/05-celular.jpg" width="420"><br>Celular | <img src="docs/imagens/06-mapa.jpg" width="420"><br>Mapa e legenda do mapa |
+| <img src="docs/imagens/07-melhorias.jpg" width="420"><br>Melhorias | <img src="docs/imagens/08-dlc.jpg" width="420"><br>DLC Pesadelo em North Point |
 
 ## 📥 Baixar
 

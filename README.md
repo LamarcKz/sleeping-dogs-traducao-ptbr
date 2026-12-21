@@ -41,12 +41,7 @@ São mais de 20 mil linhas de texto. Nomes de personagens e gangues seguem o ori
 
 ## 📥 Baixar
 
-Na página de **[versões (Releases)](https://github.com/LamarcKz/sleeping-dogs-traducao-ptbr/releases/latest)**, baixe **um** destes arquivos:
-
-| Como você quer instalar | Arquivo |
-|---|---|
-| **Instalador automático** (recomendado) | `Sleeping.Dogs.DE.PT-BR.v1.0.zip` |
-| **Delta Patcher ou xdelta3** | `Sleeping.Dogs.DE.PT-BR.v1.0.xdelta.zip` |
+Na página de **[versões (Releases)](https://github.com/LamarcKz/sleeping-dogs-traducao-ptbr/releases/latest)**, baixe o arquivo `Sleeping.Dogs.DE.PT-BR.v1.0.zip`.
 
 > [!IMPORTANT]
 > A tradução **não contém o jogo**. Você precisa do **Sleeping Dogs: Definitive Edition** original da **Steam**.
@@ -70,13 +65,19 @@ Se o MD5 for diferente, use na Steam: botão direito no jogo > **Propriedades > 
 
 ## 🛠️ Como aplicar
 
-### Jeito fácil: instalador automático (Windows)
-
 1. **Feche o jogo.**
 2. Extraia o `Sleeping.Dogs.DE.PT-BR.v1.0.zip` em qualquer pasta.
-3. Dê dois cliques em **`instalar.bat`**.
-4. Ele acha o jogo na Steam sozinho. Se não achar, cole o caminho da pasta do jogo (a que tem o `UI.big`) e aperte Enter.
-5. Quando aparecer **"Tradução instalada!"**, aperte qualquer tecla para fechar.
+3. Dê dois cliques em **`instalar.bat`**. Abre uma janela de terminal com este menu:
+
+```
+  [1] Instalar a tradução
+  [2] Desinstalar a tradução
+  [3] Escolher outra pasta do jogo
+  [0] Sair
+```
+
+4. O instalador acha o jogo na Steam sozinho e mostra a pasta no topo. Se não achar, ou se for outra pasta, use a opção **3**: abre a janela do Windows para escolher a pasta do jogo (a que tem o arquivo `UI.big`).
+5. Digite **1** e aperte Enter. Quando aparecer **"Tradução instalada!"**, pode fechar.
 
 O instalador confere o MD5 antes e depois de instalar. Ele não faz nada se os arquivos não forem os originais.
 
@@ -84,33 +85,7 @@ O instalador confere o MD5 antes e depois de instalar. Ele não faz nada se os a
 > Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações > Executar assim mesmo**. O aviso aparece para qualquer arquivo baixado da internet.
 
 > [!NOTE]
-> **Não tem nenhum `.exe`.** O instalador é um script do PowerShell em texto aberto, que dá para ler no Bloco de Notas. Ele só mexe em `UI.big` e `UI.bix` e não baixa nada da internet. O código está na pasta [`instalador`](instalador).
-
-### Delta Patcher (Windows)
-
-1. Baixe o **[Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)** e extraia o `Sleeping.Dogs.DE.PT-BR.v1.0.xdelta.zip`.
-2. No Delta Patcher, em **Original file**, escolha o `UI.big` da pasta do jogo.
-3. Em **XDelta patch**, escolha o `UI.big.xdelta` e clique em **Apply patch**.
-4. Repita com o `UI.bix` e o `UI.bix.xdelta`.
-
-> [!TIP]
-> Faça uma cópia do `UI.big` e do `UI.bix` antes. O Delta Patcher grava a tradução por cima do arquivo escolhido.
-
-### Pela linha de comando (xdelta3)
-
-Na pasta do jogo, com os patches ao lado:
-
-```
-xdelta3 -d -s UI.big UI.big.xdelta UI.big.novo
-xdelta3 -d -s UI.bix UI.bix.xdelta UI.bix.novo
-```
-
-Depois troque os originais pelos arquivos `.novo`. Os arquivos traduzidos têm este MD5:
-
-| Arquivo | Tamanho | MD5 |
-|---|---|---|
-| `UI.big` | 215.384.064 bytes | `75eb4fab303b635c1ecd371dcbd4b446` |
-| `UI.bix` | 166.104 bytes | `035b33909a00a231cf29761fe0307837` |
+> **Não tem nenhum `.exe`.** O `instalar.bat` é um arquivo de texto: dá para abrir no Bloco de Notas e ler tudo o que ele faz. Ele só mexe em `UI.big` e `UI.bix` e não baixa nada da internet. O código é o [`instalar.bat`](instalar.bat) deste repositório.
 
 ## ▶️ Como jogar
 
@@ -123,12 +98,12 @@ Depois troque os originais pelos arquivos `.novo`. Os arquivos traduzidos têm e
 
 ## ↩️ Como desinstalar
 
-- Se instalou com o instalador automático, dê dois cliques em **`desinstalar.bat`**.
-- Se usou o Delta Patcher, coloque de volta as cópias que você fez.
-- Em qualquer caso, funciona também: botão direito no jogo na Steam > **Propriedades > Arquivos instalados > Verificar integridade dos arquivos**.
+Abra o **`instalar.bat`** e escolha a opção **2**. O jogo volta exatamente aos arquivos originais em inglês.
+
+Outra forma: botão direito no jogo na Steam > **Propriedades > Arquivos instalados > Verificar integridade dos arquivos**.
 
 > [!WARNING]
-> Quando a Steam atualiza o jogo ou você verifica a integridade dos arquivos, a tradução pode sair. Se o jogo voltar para o inglês, aplique de novo.
+> Quando a Steam atualiza o jogo ou você verifica a integridade dos arquivos, a tradução pode sair. Se o jogo voltar para o inglês, rode o `instalar.bat` e escolha a opção 1 de novo.
 
 ## ⚠️ Limitações conhecidas
 
@@ -146,15 +121,9 @@ Verifique a integridade dos arquivos na Steam (veja [Qual versão usar](#-qual-v
 </details>
 
 <details>
-<summary><b>O Delta Patcher deu erro de checksum.</b></summary>
-
-O seu `UI.big` ou `UI.bix` não é a versão que o patch espera. Confira o MD5 na seção [Qual versão usar](#-qual-versão-usar).
-</details>
-
-<details>
 <summary><b>Algumas coisas aparecem em inglês e outras em português.</b></summary>
 
-Uma atualização da Steam pode ter desfeito parte da instalação. Verifique a integridade dos arquivos e aplique a tradução de novo.
+Uma atualização da Steam pode ter desfeito parte da instalação. Verifique a integridade dos arquivos na Steam e instale a tradução de novo.
 </details>
 
 <details>
@@ -181,8 +150,8 @@ Veja o [CHANGELOG](CHANGELOG.md).
 
 ## 👤 Créditos
 
-Tradução, instalador e ferramentas por **[LamarcKz](https://github.com/LamarcKz)**.
+Tradução e instalador por **[LamarcKz](https://github.com/LamarcKz)**.
 
 ## ⚖️ Aviso legal
 
-Projeto de fã, sem fins lucrativos e sem ligação com a Square Enix ou a United Front Games. Sleeping Dogs é marca registrada da Square Enix. Este repositório distribui apenas um patch com as diferenças da tradução: **nenhum arquivo do jogo é distribuído**. Use o patch só com uma cópia do jogo que você possui.
+Projeto de fã, sem fins lucrativos e sem ligação com a Square Enix ou a United Front Games. Sleeping Dogs é marca registrada da Square Enix. Este repositório distribui apenas os textos traduzidos e um instalador que os aplica: **nenhum arquivo do jogo é distribuído**. Use o patch só com uma cópia do jogo que você possui.
